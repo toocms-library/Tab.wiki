@@ -1,1 +1,1 @@
-Welcome to the TooCMSAndroidFrame wiki!
+Welcome to the Tab wiki!
